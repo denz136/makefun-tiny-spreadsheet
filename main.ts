@@ -1,4 +1,5 @@
-// tiny-spreadsheet entry: decompresses and runs the packed core (core.ts).
+// tiny-spreadsheet entry (make.fun formula evaluator).
+// Decompresses the packed core (core.ts) and runs it as CommonJS.
 import{readFileSync as R}from"node:fs";import{gunzipSync as G}from"node:zlib";import{createRequire as Q}from"node:module";
 globalThis.require=Q(import.meta.url);
 const S=R(new URL("core.ts",import.meta.url),"utf8");
