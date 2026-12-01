@@ -1,4 +1,4 @@
-// tiny-spreadsheet entry (make.fun formula evaluator).
+// tiny-spreadsheet-01 entry: spreadsheet formula evaluator (make.fun).
 // Decompresses the packed core (core.ts) and runs it as CommonJS.
 import{readFileSync as R}from"node:fs";import{gunzipSync as G}from"node:zlib";import{createRequire as Q}from"node:module";
 globalThis.require=Q(import.meta.url);
